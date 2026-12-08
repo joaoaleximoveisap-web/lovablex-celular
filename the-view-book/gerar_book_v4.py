@@ -3,7 +3,7 @@
 Sistema visual
 - Forma de assinatura: as duas hastes do "V" da logo, em faixas diagonais
   azul sobre azul, com brilho bronze no encontro (páginas escuras).
-- Fotos com um canto cortado na diagonal, no ângulo da cobertura do prédio.
+- Fotos inteiras, sem cantos cortados.
 - Cor de destaque bronze (luzes quentes da capa), só em títulos e detalhes.
 - Rótulo pequeno espaçado com traço curto, números grandes finos com
   unidade pequena e divisórias verticais, rodapé discreto sem número de página.
@@ -179,7 +179,7 @@ def capa(c):
 @pagina
 def manifesto(c):
     fundo(c, MARFIM)
-    foto(c, of("003-009"), 0, 0, 780, H, fy=0.35, corte="tr", s=220)
+    foto(c, of("003-009"), 0, 0, 780, H, fy=0.35)
     y = cabeca(c, 900, 720, "MANIFESTO", ["Viver só,", "receber bem,", "investir melhor."], tam=64, maxw=620)
     corpo(c, 900, y - 90, ["Poucos metros, pensados em cada detalhe.", "Lazer do térreo ao rooftop.",
                            "Serviços que devolvem tempo.", "Um endereço para quem escolheu", "viver com leveza."], maxw=600)
@@ -211,7 +211,7 @@ def arquitetura(c):
 @pagina
 def assinatura(c):
     fundo(c, AREIA)
-    foto(c, of("010-054"), 760, 0, 840, H, box=(603, 0, 1563, 1237), fy=0.4, corte="tl", s=230)
+    foto(c, of("010-054"), 760, 0, 840, H, box=(603, 0, 1563, 1237), fy=0.4)
     y = cabeca(c, M, 720, "ASSINATURA", ["Madeira, vidro", "e horizonte."], tam=64, maxw=560)
     corpo(c, M, y - 90, ["Brises em madeira desenham a fachada", "do térreo e abrem a chegada", "para a cidade."], maxw=560)
     rodape(c, imagem=True, sobre_foto_dir=True)
@@ -263,7 +263,7 @@ def agenda(c):
 @pagina
 def bairro(c):
     fundo(c, MARFIM)
-    foto(c, of("008-052"), 0, 0, 960, H, fx=0.45, corte="tr", s=240)
+    foto(c, of("008-052"), 0, 0, 960, H, fx=0.45)
     legenda(c, 40, 70, "Vista aérea real")
     y = cabeca(c, 1060, 720, "BAIRRO AURORA", ["No caminho", "do que a cidade", "tem de melhor."], tam=54, maxw=440)
     corpo(c, 1060, y - 90, ["Terreno de esquina, entre a", "Gleba Palhano e a região do", "Shopping Catuaí."], maxw=440)
@@ -275,8 +275,8 @@ def vizinhanca(c):
     fundo(c, MARFIM)
     c.setFillColorRGB(*AREIA); c.rect(0, 0, W, 360, stroke=0, fill=1)
     cabeca(c, M, 790, "VIZINHANÇA", ["Compras, saúde e gastronomia por perto."], tam=54)
-    foto(c, v1("008-013"), M, 130, 860, 460, corte="tl", s=150)
-    foto(c, v1("008-014"), M + 890, 130, 510, 460, corte="br", s=150)
+    foto(c, v1("008-013"), M, 130, 860, 460)
+    foto(c, v1("008-014"), M + 890, 130, 510, 460)
     legenda(c, M + 24, 156, "Catuaí, Muffato e Hospital Unimed")
     legenda(c, M + 914, 156, "Vale das Araucárias")
     rodape(c)
@@ -285,7 +285,7 @@ def vizinhanca(c):
 @pagina
 def chegada(c):
     fundo(c, MARFIM)
-    foto(c, of("013-068"), 0, 0, 880, H, box=(551, 0, 1647, SEM_LEGENDA), corte="tr", s=220)
+    foto(c, of("013-068"), 0, 0, 880, H, box=(551, 0, 1647, SEM_LEGENDA))
     legenda(c, 40, 70, "Fachada")
     y = cabeca(c, 980, 720, "CHEGADA", ["Uma entrada", "à altura de", "quem chega."], tam=60, maxw=520)
     corpo(c, 980, y - 90, ["Pedra natural e jardim vertical", "recebem quem chega pela rua."], maxw=520)
@@ -304,7 +304,7 @@ def hospitalidade(c):
 @pagina
 def conveniencia(c):
     fundo(c, AREIA)
-    foto(c, of("018-073"), 820, 0, 780, H, box=(380, 0, 1560, 1237), corte="tl", s=220)
+    foto(c, of("018-073"), 820, 0, 780, H, box=(380, 0, 1560, 1237))
     legenda(c, 860, 70, "Mercado 24 horas")
     y = cabeca(c, M, 720, "CONVENIÊNCIA", ["O que faltar,", "a um elevador", "de distância."], tam=60, maxw=600)
     corpo(c, M, y - 90, ["Para a despensa, a qualquer hora", "do dia ou da noite."], maxw=600)
@@ -346,8 +346,8 @@ def deck(c):
     fundo(c, MARFIM)
     c.setFillColorRGB(*AREIA); c.rect(0, 0, W, 400, stroke=0, fill=1)
     cabeca(c, M, 790, "ÁGUA E SOL", ["Um refúgio para todos os dias, em qualquer estação."], tam=50, maxw=1400)
-    foto(c, of("020-075"), M, 100, 900, 560, corte="tl", s=190)
-    foto(c, of("021-076"), M + 930, 100, 470, 560, corte="br", s=190)
+    foto(c, of("020-075"), M, 100, 900, 560)
+    foto(c, of("021-076"), M + 930, 100, 470, 560)
     legenda(c, M + 24, 126, "Área da piscina")
     legenda(c, M + 954, 126, "Deck")
     rodape(c)
@@ -356,7 +356,7 @@ def deck(c):
 @pagina
 def rooftop(c):
     fundo(c, NOITE); motivo(c, vx=1560, brilho=0.6)
-    foto(c, of("022-080"), 0, 0, 720, H, corte="tr", s=220)
+    foto(c, of("022-080"), 0, 0, 720, H)
     y = cabeca(c, 830, 720, "ROOFTOP", ["A cidade", "aos seus pés."], escuro=True, tam=66, maxw=560)
     corpo(c, 830, y - 90, ["No topo da torre, bem-estar,", "trabalho e convívio com a vista", "aberta para Londrina."], escuro=True, maxw=560)
     rodape(c, escuro=True, imagem=True)
@@ -383,10 +383,10 @@ def gourmet(c):
 @pagina
 def coworking(c):
     fundo(c, MARFIM)
-    foto(c, of("028-086"), 0, 0, 1000, H, corte="tr", s=220)
+    foto(c, of("028-086"), 0, 0, 1000, H)
     legenda(c, 40, 70, "Coworking")
     cabeca(c, 1090, 760, "TRABALHO", ["Produtividade", "em outra", "perspectiva."], tam=46, maxw=420)
-    foto(c, of("029-087"), 1090, 130, 420, 300, corte="br", s=110)
+    foto(c, of("029-087"), 1090, 130, 420, 300)
     legenda(c, 1110, 152, "Café bar", tam=17)
     rodape(c, imagem=False)
 
@@ -394,7 +394,7 @@ def coworking(c):
 @pagina
 def podcast(c):
     fundo(c, NOITE)
-    foto(c, of("027-085"), 860, 0, 740, H, box=(604, 0, 1588, 1237), corte="tl", s=220)
+    foto(c, of("027-085"), 860, 0, 740, H, box=(604, 0, 1588, 1237))
     y = cabeca(c, M, 720, "PODCAST ROOM", ["Sua voz,", "seu estúdio."], escuro=True, tam=66, maxw=640)
     corpo(c, M, y - 90, ["Um espaço equipado para gravar,", "produzir e se conectar."], escuro=True, maxw=640)
     rodape(c, escuro=True, imagem=True)
@@ -441,7 +441,7 @@ def plantas(c, par):
     c.setStrokeColorRGB(*BRONZE); c.setLineWidth(1.4); c.line(M, 784, M + 34, 784)
     for i, (img, m2, nome, un, desc) in enumerate(par):
         x = M + i * 720
-        foto(c, v1(img), x, 100, 480, 565, corte="tl" if i == 0 else "tr", s=120)
+        foto(c, v1(img), x, 100, 480, 565)
         tx = x + 510
         c.setFillColorRGB(*BRONZE); c.setFont(L, 88); c.drawString(tx, 580, m2)
         c.setFont(L, 26); c.drawString(tx + pdfmetrics.stringWidth(m2, L, 88) + 6, 580, "m²")
@@ -549,7 +549,7 @@ def estimativa(c):
 @pagina
 def ficha(c):
     fundo(c, MARFIM)
-    foto(c, of("012-059"), 1000, 0, 600, H, fx=0.45, corte="tl", s=220)
+    foto(c, of("012-059"), 1000, 0, 600, H, fx=0.45)
     cabeca(c, M, 790, "FICHA TÉCNICA", ["O projeto em números."], tam=54, maxw=860)
     dados = [("3", "mil m²", "de terreno"), ("21", "", "pavimentos e rooftop"), ("323", "", "unidades"),
              ("17", "", "unidades por andar"), ("218", "", "vagas cobertas"), ("4", "", "elevadores panorâmicos")]

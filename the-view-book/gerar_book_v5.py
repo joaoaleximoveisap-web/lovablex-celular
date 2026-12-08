@@ -2,8 +2,8 @@
 
 Sistema visual
 - Assinatura: o símbolo oficial (as três barras do "E", com o espaçamento
-  original) aparece pequeno, só no rótulo de cada página e no rodapé.
-  Nada de formas grandes: a página fica limpa.
+  original) aparece pequeno no rótulo e no rodapé, e grande em só três
+  páginas (conceito, agenda e diferenciais), sempre inteiro e longe do texto.
 - Fotos inteiras, sem cantos cortados.
 - Cor de destaque bronze (luzes quentes da capa), só em títulos e detalhes.
 - Rótulo pequeno espaçado com traço curto, números grandes finos com
@@ -93,6 +93,28 @@ def altura_simbolo(w): return (3 * _SH + _G1 + _G2) * w / _SW
 def simbolo(c, x, y, w, cor=SIMB, alfa=1):
     c.saveState(); c.setFillColorRGB(*cor); c.setFillAlpha(alfa)
     for r in barras(x, y, w): c.rect(*r, stroke=0, fill=1)
+    c.restoreState()
+
+def simbolo_grande(c, x, y, w, livre, brilho=0.0, cor=None):
+    """Símbolo em escala de arquitetura, só em poucas páginas.
+    Regras: as três barras sempre inteiras na altura da página, só vaza pela
+    lateral e nunca encosta em texto (livre = caixa de texto mais próxima)."""
+    h = altura_simbolo(w)
+    assert y >= 0 and y + h <= H, "Símbolo grande cortado em cima ou embaixo"
+    lx0, ly0, lx1, ly1 = livre
+    assert x + w <= lx0 or x >= lx1 or y + h <= ly0 or y >= ly1, "Símbolo grande atrás de texto"
+    c.saveState()
+    pa = c.beginPath()
+    for r in barras(x, y, w): pa.rect(*r)
+    c.setFillColorRGB(*(cor or NOITE2)); c.drawPath(pa, stroke=0, fill=1)
+    if brilho:
+        c.clipPath(pa, stroke=0, fill=0)
+        g = 300; yy, xx = np.mgrid[0:g, 0:g]
+        d = np.sqrt((xx - g / 2) ** 2 + (yy - g / 2) ** 2) / (g / 2)
+        a = np.clip(1 - d, 0, 1) ** 1.8 * brilho
+        im = Image.new("RGBA", (g, g), rgb255(BRONZE_CL) + (0,)); im.putalpha(Image.fromarray((a * 255).astype(np.uint8)))
+        rr = 520
+        c.drawImage(ImageReader(im), W - rr, y - rr, 2 * rr, 2 * rr, mask="auto")
     c.restoreState()
 
 def esp_txt(c, x, y, txt, cor, tam=11, esp=4, fonte=MD, alinha="esq", alfa=1):
@@ -188,6 +210,7 @@ def manifesto(c):
 @pagina
 def conceito(c):
     fundo(c, NOITE)
+    simbolo_grande(c, 1020, 330, 760, livre=(M, 120, 1530, 300), brilho=0.6)
     y = cabeca(c, M, 780, "O CONCEITO", ["Dois pilares", "no mesmo edifício."], escuro=True, tam=60)
     corpo(c, M, y - 60, ["Moradia individual e short stay,", "os dois voltados ao bem-estar."], escuro=True, maxw=560)
     dados = [("1 em 5", "", ["lares brasileiros têm", "um único morador"]),
@@ -244,6 +267,7 @@ def empresas(c):
 @pagina
 def agenda(c):
     fundo(c, NOITE)
+    simbolo_grande(c, 1140, 455, 560, livre=(M, 120, 1460, 450), brilho=0.45)
     y = cabeca(c, M, 780, "AGENDA DA CIDADE", ["Um ano inteiro de eventos."], escuro=True, tam=58)
     corpo(c, M, y - 56, ["Negócios, cultura e esporte mantêm a procura por hospedagem nos doze meses."], escuro=True, maxw=1300)
     grupos = [("Negócios", ["Congresso Brangus", "Startup Day Londrina", "ELI Summit", "Health Connect Summit"]),
@@ -411,6 +435,7 @@ def jogos(c):
 @pagina
 def diferenciais(c):
     fundo(c, MARFIM)
+    simbolo_grande(c, 1200, 600, 380, livre=(M, 160, 1500, 580), cor=hx("EEE8DE"))
     cabeca(c, M, 790, "DIFERENCIAIS", ["O luxo está nos detalhes."], tam=56)
     itens = [("Piso vinílico", ["Conforto acústico e térmico,", "com manutenção simples"]),
              ("Rebaixo de gesso", ["Acabamento superior, com", "pontos de iluminação"]),

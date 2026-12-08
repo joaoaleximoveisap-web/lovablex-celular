@@ -1,7 +1,7 @@
 """Aplica as correções no book The View sem refazer as páginas aprovadas.
 
-Páginas 03, 04 e 30: texto refeito com Jost.
-Páginas 18 a 22: foto trocada pelos renders da apresentação Breve Lançamento.
+Páginas 03 e 04: texto refeito com Jost.
+Páginas 18 a 22 e 30 seguem como no book v1 (fotos oficiais do lazer).
 """
 import io, re, sys
 from PIL import Image
@@ -65,7 +65,7 @@ def p03(c):
     cols = [
         ("01", "Bem-estar", ["Uma rotina de cuidado", "com o corpo e a mente,", "do térreo ao rooftop."]),
         ("02", "Hospitalidade", ["Atendimento com padrão", "de hotel para quem mora", "e para quem se hospeda."]),
-        ("03", "Vida urbana", ["Três lojas no térreo para", "resolver a rotina sem", "sair de casa."]),
+        ("03", "Vida urbana", ["Um bairro novo, com a", "rotina da cidade ao", "alcance de casa."]),
         ("04", "Investimento", ["Compactos para morar ou", "para short stay, com", "potencial de renda."]),
     ]
     for i, (n, t, linhas) in enumerate(cols):
@@ -103,36 +103,6 @@ s = p.get_contents().get_data().decode("latin1")
 s = s[: s.index("q\n1 1 1 rg\nBT")]  # só as duas imagens
 set_stream(p, wr, s)
 p.merge_page(overlay(p04))
-
-# 30 contracapa: showroom e protocolo do RI
-def p30(c):
-    label(c, 0, 400, "VISITE O SHOWROOM DAJ", TRAV, size=14, sp=8, center=True)
-    text(c, W / 2, 352, "Av. Madre Leônia Milito, 1330, sala 5, térreo", 20, TAUPE, center=True)
-    text(c, W / 2, 324, "Gleba Palhano, Londrina, Paraná", 20, TAUPE, center=True)
-    text(c, W / 2, 36, "Protocolo do RI 525.363. Imagens ilustrativas.", 11, TAUPE, center=True)
-p = pages[29]
-s = p.get_contents().get_data().decode("latin1")
-s2 = re.sub(r"q\n[^\n]*rg\nBT[^\n]*\(CONHE\\001A O DECORADO\) Tj ET\nQ\n", "", s)
-assert s2 != s
-set_stream(p, wr, s2)
-p.merge_page(overlay(p30))
-
-# 18 a 22: troca das fotos, mesmo quadro e mesma proporção
-trocas = {
-    18: ("ee8ac2da", (1600, 900), "a-029-038.png", None),
-    19: [("9ef3e109", (1000, 900), "a-023-031.png", None),
-         ("0d7bb78e", (440, 300), "a-022-030.png", None)],
-    20: ("423752af", (780, 900), "a-024-032.png", (1215, 0, 2400, 1215)),  # metade direita da montagem
-    21: ("4bd8709a", (1600, 900), "a-025-033.png", None),
-    22: ("81743 4b9".replace(" ", ""), (700, 900), "a-017-023.png", (700, 0, 1720, 1215)),  # sem a legenda gravada
-}
-for pg, lst in trocas.items():
-    for key, box, f, crop in (lst if isinstance(lst, list) else [lst]):
-        im = fit(f"{EX}/{f}", box, crop)
-        alvo = [x for x in pages[pg - 1].images if key in x.name]
-        assert len(alvo) == 1, (pg, key)
-        alvo[0].replace(im, quality=93)
-        print(pg, f, im.size)
 
 wr.compress_identical_objects()
 with open(OUT, "wb") as fh: wr.write(fh)

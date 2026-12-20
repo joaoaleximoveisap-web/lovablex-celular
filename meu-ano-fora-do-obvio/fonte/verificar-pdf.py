@@ -6,9 +6,10 @@ norm = lambda s: re.sub(r"\s+([,)])", r"\1", re.sub(r"\s+", " ", EMOJI.sub("", u
 capa = subprocess.run(["pdftotext", "-f", "1", "-l", "1", pdf, "-"], capture_output=True, text=True).stdout
 tudo = norm(subprocess.run(["pdftotext", pdf, "-"], capture_output=True, text=True).stdout)
 txt = open("prompt-meu-ano-fora-do-obvio.txt", encoding="utf-8").read().split("\n---\n", 1)[1]
+txt = txt.split("<!DOCTYPE html>")[0]  # o código do modelo é testado à parte (testar-modelo-do-pdf)
 bruto = open(pdf, "rb").read()
 falhas = []
-if "Anexe este PDF" not in capa or "Começar minha retrospectiva." not in capa:
+if "Anexe este PDF" not in capa or "Toque em enviar." not in capa:
     falhas.append("capa sem a ação principal")
 faltando = [l for l in (norm(x) for x in txt.splitlines()) if l and l not in tudo]
 if faltando:

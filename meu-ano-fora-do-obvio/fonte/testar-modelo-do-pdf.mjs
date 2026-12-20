@@ -8,7 +8,7 @@ const texto = execFileSync('pdftotext', ['-layout', 'Meu Ano Fora do Óbvio.pdf'
   .replace(/\f/g, '\n');
 const ini = texto.indexOf('<!DOCTYPE html>'), fim = texto.indexOf('</html>') + 7;
 let html = texto.slice(ini, fim).split('\n').map((l) => l.replace(/^ {0,6}/, '')).join('\n');
-const dados = readFileSync('exemplo/dados-ficticios.json', 'utf8');
+const dados = readFileSync('exemplo/1-profissional.json', 'utf8');
 html = html.replace(/(<script id="dados" type="application\/json">)[\s\S]*?(<\/script>)/, `$1\n${dados}\n$2`);
 writeFileSync('/tmp/modelo-extraido-do-pdf.html', html);
 const b = await chromium.launch();
@@ -20,6 +20,6 @@ await p.click('#revelar'); await p.waitForTimeout(700);
 const n = await p.$$eval('.story', (e) => e.length);
 const cor = await p.$eval('.story.ativo', (e) => getComputedStyle(e).backgroundImage);
 await b.close();
-const ok = n === 10 && !erros.length && cor.includes('gradient');
+const ok = n === 12 && !erros.length && cor.includes('gradient');
 console.log(ok ? `OK: modelo lido do PDF funciona (${n} stories, sem erros).` : `FALHA: ${n} stories, erros: ${erros}, fundo: ${cor}`);
 process.exit(ok ? 0 : 1);

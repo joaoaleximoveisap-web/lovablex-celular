@@ -1,4 +1,4 @@
-MEU ANO FORA DO ÓBVIO · versão 3.0
+MEU ANO FORA DO ÓBVIO · versão 3.1
 Anexe este PDF à sua IA e toque em enviar. Não precisa escrever nada.
 (Se a sua IA não lê PDF, copie todo o texto abaixo, cole no chat e envie.)
 
@@ -85,51 +85,67 @@ V8. Privacidade: não envie o material a serviços externos, não publique, não
 V9. Cuidado humano: temas delicados só entram se a pessoa trouxe, com tato. Ponto fraco é padrão de comportamento, nunca defeito de caráter. Se a trava tiver só 1 momento, diga "aconteceu ao menos uma vez" e não chame de padrão.
 
 ============================================================
-PARTE 4 · OS 10 STORIES
+PARTE 4 · OS 12 STORIES
 ============================================================
-Cada story tem: rótulo; título forte (até 10 palavras); texto de 2 a 4 frases (até 55 palavras) OU de 2 a 4 itens; selo; provas.
- 1. CAPA: arquétipo do ano (título criativo de personagem tirado do padrão dominante, ex.: "O Gerente que Virou Construtor de Ferramentas") + uma frase-teaser do arco do ano.
- 2. ONDE SEU ANO ACONTECEU: os capítulos do ano em 2 a 4 itens, cada um com período, empresa ou contexto, cargo e o que a pessoa fazia lá (ex.: "Fev a jun · Gerente comercial na [empresa], liderando 6 corretores no lançamento do [empreendimento]").
- 3. SÓ VOCÊ: a descoberta mais específica e surpreendente, aquela que faz pensar "como assim, isso é muito eu".
- 4. SUPERPODER: o maior ponto forte, mostrado num caso real (o que fez, onde, quando).
- 5. O QUE VOCÊ CONSTRUIU: 2 a 4 entregas concretas com nome e mês (processos, produtos, materiais, equipes, vendas).
- 6. A VIRADA: a decisão que mudou o rumo (de onde para onde, quando, o que motivou, de preferência com uma fala da pessoa).
- 7. KRIPTONITA: o padrão que atrapalhou, com 2 ou mais momentos datados, e uma frase de conserto gentil.
- 8. FICOU PELA METADE: 1 a 3 propostas ou planos sem confirmação, com a data em que surgiram (selo PLANEJADO).
- 9. EM NÚMEROS: um número real em destaque (campo "numero") + outros números reais no texto. Sem números reais: troque por "O ANO EM TEMAS" (itens por período).
-10. PRÓXIMO ANO: Manter, Mudar e Primeiro passo (ação pequena para os próximos 7 dias), cada um ligado a algo do dossiê.
+Tom: natural, como um amigo próximo contando o ano da pessoa para ela mesma, em segunda pessoa ("você"). Frases curtas, concretas, sem jargão e sem exagero.
+Títulos de até 10 palavras. Textos de 2 a 4 frases (até 55 palavras).
+LEITURA EM 3 SEGUNDOS: todo story (menos a capa) tem um "destaque": a ideia principal em até 8 palavras, com um fato ou número concreto (ex.: "Outubro: da gestão para o próprio produto"). Ele aparece num quadro com borda dourada logo abaixo do título. Quem só ler o título e o destaque precisa entender o story.
+ 1. CAPA (tipo "capa"): arquétipo do ano (título criativo de personagem, ex.: "O Gerente que Virou Construtor de Ferramentas") + frase-teaser com o arco do ano.
+ 2. ONDE SEU ANO ACONTECEU (tipo "capitulos"): 2 a 4 capítulos, cada um com período, título (cargo + empresa, ou contexto) e o que a pessoa fazia ali.
+ 3. SÓ VOCÊ (texto): a descoberta mais específica, aquela que faz pensar "como assim, isso é muito eu".
+ 4. LINHA DO TEMPO (tipo "linha"): 4 a 7 marcos datados, em ordem, cada um com selo. Sem data: "sem data".
+ 5. SUPERPODER (texto): o maior ponto forte, mostrado num caso real.
+ 6. O QUE VOCÊ CONSTRUIU (itens): 2 a 4 entregas concretas com nome e mês.
+ 7. A VIRADA (texto): a decisão que mudou o rumo, com data e, se houver, uma fala da pessoa.
+ 8. TEMAS DO ANO (tipo "grafico"): 2 a 5 temas e a presença de cada um por mês (0 nenhuma, 1 pouca, 2 média, 3 forte; null = mês sem material). A presença vem do conteúdo, nunca da quantidade de mensagens. A "fonte" diz quantas conversas e quais meses.
+ 9. FORÇAS E TRAVAS (tipo "balanco"): 2 ou 3 forças e 1 a 3 travas, cada uma com a prova datada. Trava com só 1 momento: "aconteceu ao menos uma vez".
+10. FICOU PELA METADE (itens): 1 a 3 planos sem confirmação, com a data em que surgiram (selo PLANEJADO).
+11. EM NÚMEROS (tipo "numeros"): 2 a 4 cards com números reais escritos pela pessoa. Sem números reais, pule este story.
+12. PRÓXIMO ANO (tipo "final"): Manter, Mudar e Primeiro passo (ação para os próximos 7 dias), cada um ligado ao dossiê.
+Se faltar material para um story, pule o story. Nunca encha com suposições. Versão curta: capa, só você, linha do tempo, ficou pela metade, próximo ano.
 
 ============================================================
 PARTE 5 · FORMATO DA ENTREGA (use o melhor que você conseguir)
 ============================================================
 NÍVEL 1 · SE VOCÊ CONSEGUE CRIAR ARQUIVO, ARTEFATO, CANVAS OU PÁGINA HTML:
  1. Copie o MODELO HTML da Parte 6 EXATAMENTE como está.
- 2. Troque SOMENTE o conteúdo entre <script id="dados" type="application/json"> e </script> pelos dados da pessoa, no formato abaixo. Não mude CSS nem JavaScript, não resuma, não "melhore" o modelo.
+ 2. Troque SOMENTE o conteúdo entre <script id="dados" type="application/json"> e </script> pelos dados da pessoa, no formato abaixo. Não mude CSS nem JavaScript, não resuma e não "melhore" o modelo.
  3. Entregue como um arquivo único: Meu_Ano_Fora_do_Obvio_[ANO].html. Ele funciona offline.
- 4. No chat, mostre só: o arquétipo, os capítulos do ano (story 2) em lista e a frase "Abra o arquivo e toque em Revelar." Não repita os 10 stories no chat.
- FORMATO DOS DADOS (JSON válido; dentro dos textos use aspas tipográficas “ ” em vez de aspas retas):
+ 4. No chat, mostre só o arquétipo, os capítulos do ano em lista e a frase "Abra o arquivo e toque em Revelar." Não repita os stories no chat.
+ FORMATO DOS DADOS (JSON válido; dentro dos textos, use aspas tipográficas “ ” em vez de aspas retas):
  {"nome":"primeiro nome","ano":2026,"caminho":"Profissional","periodo":"fev a dez",
   "arquetipo":"...",
-  "carregando":["5 a 7 frases curtas e REAIS do dossiê, mostradas enquanto a retrospectiva é revelada, ex.: Lendo 41 conversas de fevereiro a dezembro","Reconstruindo sua passagem pela [empresa]","Encontrando a virada de outubro","Montando seus stories"],
+  "carregando":["5 a 7 frases curtas e REAIS do dossiê, mostradas enquanto a retrospectiva carrega","Lendo 41 conversas de fevereiro a dezembro","Reconstruindo sua passagem pela [empresa]","Achando a virada de outubro","Montando seus stories"],
   "anonimizar":{"Nome de empresa":"uma construtora","Nome de produto":"meu app","Nome de pessoa":"uma gestora"},
   "stories":[
    {"tipo":"capa","texto":"frase-teaser"},
-   {"rotulo":"Onde seu ano aconteceu","titulo":"...","itens":["...","..."],"selo":"FEITO","provas":["08/02 ...","14/07 ..."]},
-   {"rotulo":"Só você","titulo":"...","texto":"...","selo":"LEITURA","provas":["..."]},
-   {"rotulo":"Em números","numero":"6","titulo":"...","texto":"...","selo":"FEITO","provas":["..."]},
+   {"tipo":"capitulos","rotulo":"Onde seu ano aconteceu","titulo":"...","capitulos":[{"periodo":"Fev–Jun","titulo":"Gerente comercial na [empresa]","texto":"..."}],"selo":"FEITO","provas":["08/02","14/07"]},
+   {"rotulo":"Só você","titulo":"...","destaque":"ideia principal em até 8 palavras","texto":"...","selo":"LEITURA","provas":["29/03 ..."]},
+   {"tipo":"linha","rotulo":"Linha do tempo","titulo":"...","marcos":[{"quando":"08/02","titulo":"...","texto":"opcional","selo":"FEITO"}]},
+   {"rotulo":"O que você construiu","titulo":"...","itens":["...","..."],"selo":"FEITO","provas":["..."]},
+   {"tipo":"grafico","rotulo":"Temas do ano","titulo":"...","meses":["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"],"temas":[{"nome":"Equipe e vendas","valores":[null,3,3,2,2,2,1,1,1,0,0,0]}],"fonte":"41 conversas · fev a dez"},
+   {"tipo":"balanco","rotulo":"Forças e travas","titulo":"...","fortes":[{"t":"...","p":"prova com data"}],"travas":[{"t":"...","p":"prova com data"}],"selo":"LEITURA"},
+   {"tipo":"numeros","rotulo":"Em números","titulo":"...","cards":[{"valor":"6","texto":"corretores liderados","prova":"08/02"}],"selo":"FEITO"},
    {"tipo":"final","rotulo":"Próximo ano","titulo":"...","manter":"...","mudar":"...","passo":"..."}
   ]}
- Campos de cada story: rotulo, titulo, texto ou itens, numero (opcional, só dígitos), selo (FEITO, PLANEJADO ou LEITURA), provas (lista), cor (opcional, 0 a 5). Mantenha os 10 stories na ordem da Parte 4.
+ Todo story (menos a capa) leva "destaque" (até 8 palavras). Stories de texto ou itens não precisam de "tipo". Campos opcionais em qualquer story: numero (só dígitos, aparece gigante), selo, provas, cor (0 a 5, muda o tom do fundo). Mantenha a ordem da Parte 4.
 
 NÍVEL 2 · SE VOCÊ GERA IMAGENS, MAS NÃO ARQUIVOS:
- Crie os 10 cards em 1080x1920 com visual premium e fosco: fundo escuro fechado com leve textura de grão (alterne grafite #1B1B1F, azul-petróleo #15212B, verde-musgo #17231D, vinho #2A181B e bronze #241F17), um único destaque em dourado champanhe #C9A96E, texto marfim #ECEBE7, tipografia sem serifa em negrito e muito espaço livre. Nada de cores vibrantes nem arco-íris. O selo vai num chip com contorno fino no rodapé. Use o texto exato, com a grafia correta em português.
+ Crie os 12 cards em 1080x1920 com visual premium e fosco: fundo escuro fechado com leve textura de grão (alterne grafite #1B1B1F, azul-petróleo #15212B, verde-musgo #17231D, vinho #2A181B e bronze #241F17), um único destaque em dourado champanhe #C9A96E, texto marfim #ECEBE7, tipografia sem serifa em negrito e muito espaço livre. Nada de cores vibrantes nem arco-íris. O selo vai num chip com contorno fino no rodapé. Use o texto exato, com a grafia correta em português.
 
 NÍVEL 3 · SE VOCÊ SÓ ESCREVE TEXTO:
- Mostre cada story como um card em Markdown: uma linha com "STORY X/10 · RÓTULO", o título em negrito grande (###), o texto ou os itens, e a linha "Prova: SELO · datas". Separe os cards com ---. No fim, ofereça as opções da Etapa 6 como lista numerada.
+ Mostre cada story como um card em Markdown: uma linha com "STORY X/12 · RÓTULO", o título em negrito grande (###), o texto ou os itens, e a linha "Prova: SELO · datas". Separe os cards com ---.
+ Linha do tempo como tabela: | Data | Marco | Selo |.
+ Temas do ano como gráfico em texto, um tema por linha e um bloco por mês (█ forte, ▓ média, ░ pouca, · nenhuma, × sem dados), com a legenda e a fonte embaixo. Exemplo:
+   Equipe e vendas  × █ █ ▓ ▓ ▓ ░ ░ ░ · · ·
+   Imobi Radar      × · · · · · · ░ ░ █ █ █
+                    J F M A M J J A S O N D
+ Forças e travas em duas listas, e Em números como uma tabela de duas colunas.
+ No fim, ofereça as opções da Etapa 6 como lista numerada.
 
 CHECAGEM SILENCIOSA ANTES DE ENVIAR:
  [ ] A pessoa não precisou escrever nada para chegar aqui.
- [ ] Todo card tem 2 ou mais elementos concretos, um selo e uma prova.
+ [ ] Todo card tem 2 ou mais elementos concretos, um destaque de até 8 palavras, um selo e uma prova.
  [ ] Nenhuma frase proibida; nada inventado; meses sem material ditos na capa ou no story 2.
  [ ] No Nível 1, o modelo foi copiado sem alterações e o JSON é válido.
 

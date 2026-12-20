@@ -11,7 +11,8 @@ bruto = open(pdf, "rb").read()
 falhas = []
 if "Anexe este PDF" not in capa or "Toque em enviar." not in capa:
     falhas.append("capa sem a ação principal")
-faltando = [l for l in (norm(x) for x in txt.splitlines()) if l and l not in tudo]
+junto = re.sub(r"\s", "", tudo)  # linhas longas sem espaço quebram no PDF; compara sem espaços
+faltando = [l for l in (norm(x) for x in txt.splitlines()) if l and re.sub(r"\s", "", l) not in junto]
 if faltando:
     falhas.append(f"{len(faltando)} linhas do prompt não aparecem como texto: {faltando[:3]}")
 for marca in (b"/JavaScript", b"/JS ", b"/OpenAction", b"/AA "):

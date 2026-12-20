@@ -1,0 +1,308 @@
+{
+ "nome": "Bia",
+ "ano": 2026,
+ "caminho": "Pessoal",
+ "periodo": "jan a nov",
+ "arquetipo": "A Corredora que Sempre Volta",
+ "carregando": [
+  "Lendo 11 conversas de janeiro a novembro",
+  "Contando os quilômetros de 10/jan a 20/abr",
+  "Reencontrando a ligação de 29/03",
+  "Desempacotando a mudança de julho",
+  "Separando o que ficou para depois",
+  "Montando seus stories"
+ ],
+ "anonimizar": {
+  "minha irmã": "alguém da família",
+  "irmã": "pessoa da família",
+  "Vila Madalena": "um bairro novo"
+ },
+ "stories": [
+  {
+   "tipo": "capa",
+   "texto": "Você saiu de 1 km para 5 km, fez as pazes com quem importa e mudou de casa. E quando a rotina caiu, você levantou de novo."
+  },
+  {
+   "tipo": "capitulos",
+   "rotulo": "Onde seu ano aconteceu",
+   "titulo": "Um ano em três tempos",
+   "capitulos": [
+    {
+     "periodo": "Jan–Abr",
+     "titulo": "O desafio dos 5 km",
+     "texto": "Plano de 12 semanas, do primeiro quilômetro sofrido aos 5 km sem parar."
+    },
+    {
+     "periodo": "Mar",
+     "titulo": "A ligação que consertou tudo",
+     "texto": "Duas semanas depois da briga sobre a festa da mãe, duas horas de conversa com a irmã."
+    },
+    {
+     "periodo": "Jul–Nov",
+     "titulo": "Casa nova, rotina nova",
+     "texto": "Mudança para a Vila Madalena, pausa na corrida e a volta com um grupo do bairro."
+    }
+   ],
+   "selo": "FEITO",
+   "provas": [
+    "10/01 · 29/03 · 12/07 · 03/10"
+   ],
+   "destaque": "Corrida, família e casa nova"
+  },
+  {
+   "rotulo": "Só você",
+   "titulo": "De 1 km para 5 km em 100 dias",
+   "texto": "Em 10 de janeiro você escreveu que não tinha passado de 1 km. Em 20 de abril, com dois pontos de exclamação: “Corri 5 km sem parar pela primeira vez!!”. Foram 100 dias entre uma frase e outra.",
+   "selo": "FEITO",
+   "provas": [
+    "10/01 · 20/04"
+   ],
+   "destaque": "1 km → 5 km em 100 dias"
+  },
+  {
+   "tipo": "linha",
+   "rotulo": "Linha do tempo",
+   "titulo": "Os seus marcos",
+   "marcos": [
+    {
+     "quando": "10/01",
+     "titulo": "Meta: correr 5 km sem parar",
+     "selo": "PLANEJADO"
+    },
+    {
+     "quando": "02/02",
+     "titulo": "Plano de 12 semanas montado",
+     "selo": "FEITO"
+    },
+    {
+     "quando": "29/03",
+     "titulo": "Pazes com a irmã, depois de 2 h de conversa",
+     "selo": "FEITO"
+    },
+    {
+     "quando": "20/04",
+     "titulo": "5 km sem parar",
+     "selo": "FEITO"
+    },
+    {
+     "quando": "12/07",
+     "titulo": "Mudança de apartamento",
+     "selo": "FEITO"
+    },
+    {
+     "quando": "03/10",
+     "titulo": "Volta à corrida com um grupo, 3x por semana",
+     "selo": "FEITO"
+    }
+   ],
+   "destaque": "6 marcos, de janeiro a outubro"
+  },
+  {
+   "rotulo": "Superpoder",
+   "titulo": "Consertar o que quebrou",
+   "texto": "Em 15 de março você não sabia como retomar a conversa com a sua irmã. Em 29 de março, ligou e ficou duas horas no telefone. Você não deixou o orgulho decidir por você.",
+   "selo": "FEITO",
+   "provas": [
+    "15/03 · 29/03"
+   ],
+   "destaque": "Você conserta o que quebrou"
+  },
+  {
+   "rotulo": "O que você construiu",
+   "titulo": "O que existe porque você fez",
+   "itens": [
+    "Um corpo que corre 5 km sem parar (abr)",
+    "A paz com a irmã (mar)",
+    "Um lar novo, montado caixa por caixa (jul)",
+    "Uma turma de corrida no bairro novo (out)"
+   ],
+   "selo": "FEITO",
+   "provas": [
+    "20/04 · 29/03 · 12/07 · 03/10"
+   ],
+   "destaque": "4 coisas que você construiu"
+  },
+  {
+   "rotulo": "A virada",
+   "titulo": "Mudar de casa mudou a rotina inteira",
+   "texto": "Em julho, a mudança trouxe um bairro de que você gostou logo de cara, mas levou junto o hábito da corrida. Em agosto, você mesma disse: “sem rotina nenhuma”.",
+   "selo": "FEITO",
+   "provas": [
+    "12/07 · 18/08"
+   ],
+   "destaque": "A mudança derrubou a rotina"
+  },
+  {
+   "tipo": "grafico",
+   "rotulo": "Temas do ano",
+   "titulo": "Onde estava a sua cabeça, mês a mês",
+   "meses": [
+    "jan",
+    "fev",
+    "mar",
+    "abr",
+    "mai",
+    "jun",
+    "jul",
+    "ago",
+    "set",
+    "out",
+    "nov",
+    "dez"
+   ],
+   "temas": [
+    {
+     "nome": "Corrida",
+     "valores": [
+      3,
+      3,
+      2,
+      3,
+      0,
+      0,
+      0,
+      2,
+      0,
+      3,
+      0,
+      null
+     ]
+    },
+    {
+     "nome": "Família",
+     "valores": [
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      null
+     ]
+    },
+    {
+     "nome": "Casa",
+     "valores": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      1,
+      0,
+      0,
+      0,
+      null
+     ]
+    },
+    {
+     "nome": "Violão",
+     "valores": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      1,
+      null
+     ]
+    }
+   ],
+   "fonte": "11 conversas · jan a nov · dezembro sem conversas",
+   "destaque": "Corrida em quase todo o ano"
+  },
+  {
+   "tipo": "balanco",
+   "rotulo": "Forças e travas",
+   "titulo": "O que te ajudou e o que te atrasou",
+   "fortes": [
+    {
+     "t": "Segue um plano até o fim",
+     "p": "12 semanas de corrida até os 5 km (02/02 a 20/04)"
+    },
+    {
+     "t": "Recomeça sem drama",
+     "p": "voltou a correr, agora em grupo (03/10)"
+    },
+    {
+     "t": "Prioriza as relações",
+     "p": "ligou para a irmã (29/03)"
+    }
+   ],
+   "travas": [
+    {
+     "t": "A rotina não sobrevive a grandes mudanças",
+     "p": "aconteceu ao menos uma vez: a mudança de julho (18/08)"
+    },
+    {
+     "t": "Vontade que não vira compra",
+     "p": "violão planejado em 05/06, ainda não comprado em 25/11"
+    }
+   ],
+   "selo": "LEITURA",
+   "destaque": "Forte em plano; trava em mudanças"
+  },
+  {
+   "rotulo": "Ficou pela metade",
+   "titulo": "O violão ainda está esperando",
+   "itens": [
+    "Comprar o violão e começar as aulas (planejado em 05/06; em 25/11, ainda não)"
+   ],
+   "selo": "PLANEJADO",
+   "provas": [
+    "05/06 · 25/11"
+   ],
+   "destaque": "O violão segue na vontade"
+  },
+  {
+   "tipo": "numeros",
+   "rotulo": "Em números",
+   "titulo": "O seu ano em números",
+   "cards": [
+    {
+     "valor": "5",
+     "texto": "km sem parar",
+     "prova": "20/04"
+    },
+    {
+     "valor": "100",
+     "texto": "dias do 1 km aos 5 km",
+     "prova": "10/01 a 20/04"
+    },
+    {
+     "valor": "3",
+     "texto": "corridas por semana com o grupo",
+     "prova": "03/10"
+    },
+    {
+     "valor": "2",
+     "texto": "horas da ligação que fez as pazes",
+     "prova": "29/03"
+    }
+   ],
+   "selo": "FEITO",
+   "destaque": "5 km, 100 dias, 3 treinos por semana"
+  },
+  {
+   "tipo": "final",
+   "rotulo": "Próximo ano",
+   "titulo": "Leve o grupo, leve a rotina.",
+   "manter": "O grupo de corrida: foi ele que te trouxe de volta em outubro.",
+   "mudar": "Antes de uma grande mudança, decida onde a rotina vai caber.",
+   "passo": "Escolha o violão até domingo e marque a primeira aula.",
+   "destaque": "Grupo mantido, violão até domingo"
+  }
+ ]
+}

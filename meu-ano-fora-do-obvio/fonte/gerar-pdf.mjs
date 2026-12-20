@@ -102,7 +102,7 @@ const html = `<!DOCTYPE html>
   <div class="barras">${'<span></span>'.repeat(10)}</div>
   <div class="kicker">Retrospectiva 2026 · em stories</div>
   <h1 class="titulo">Meu Ano<em>Fora do Óbvio</em></h1>
-  <p class="sub">A história do seu ano contada em 10 stories: <b>onde você esteve, o que construiu, a sua virada, o que travou e o próximo passo</b>. Tudo tirado das suas próprias conversas, com nomes, datas e provas.</p>
+  <p class="sub">A história do seu ano contada em 12 stories: <b>onde você esteve, a sua linha do tempo, o que construiu, a sua virada, suas forças e travas e o próximo passo</b>. Tudo tirado das suas próprias conversas, com nomes, datas e provas.</p>
   <div class="selos"><span>Qualquer IA</span><span>Só tocar</span><span>Nada inventado</span><span>Privado</span></div>
   <div class="acao">
     <div class="kicker">Como começar</div>
@@ -119,7 +119,7 @@ const html = `<!DOCTYPE html>
   <div class="tres">
     <div><div class="n">01</div><h3>Escolha o caminho</h3><p>Profissional ou Pessoal. Um de cada vez, sem misturar trabalho e vida pessoal.</p></div>
     <div><div class="n">02</div><h3>Escolha a fonte</h3><p>Todo o histórico que a IA enxerga, um projeto específico, conversas coladas ou o Modo Entrevista.</p></div>
-    <div><div class="n">03</div><h3>Toque em revelar</h3><p>A IA cria um arquivo com tela de carregamento animada e os seus 10 stories em tela cheia.</p></div>
+    <div><div class="n">03</div><h3>Toque em revelar</h3><p>A IA cria um arquivo com carregamento animado, linha do tempo, gráfico e os seus 12 stories em tela cheia.</p></div>
   </div>
   <div class="grade">
     <div class="bloco"><h3>Profundidade de verdade</h3><ul>
@@ -132,10 +132,10 @@ const html = `<!DOCTYPE html>
       <p style="margin-top:1.5mm"><span class="chip c-p">PLANEJADO</span> ficou na intenção</p>
       <p style="margin-top:1.5mm"><span class="chip c-l">LEITURA</span> interpretação da IA, com a base explicada</p>
       <p style="margin-top:2mm">Cada card mostra a data e a conversa de origem. Sem prova, sem card.</p></div>
-    <div class="bloco"><h3>Os 10 stories</h3><ul>
-      <li>Capa com o seu arquétipo do ano</li><li>Onde seu ano aconteceu · Só você</li>
-      <li>Superpoder · O que você construiu · A virada</li><li>Kriptonita · Ficou pela metade</li>
-      <li>Em números · Próximo ano</li></ul></div>
+    <div class="bloco"><h3>Os 12 stories</h3><ul>
+      <li>Capa com o seu arquétipo do ano · Capítulos do ano</li><li>Só você · Linha do tempo animada</li>
+      <li>Superpoder · O que você construiu · A virada</li><li>Gráfico de temas mês a mês · Forças e travas</li>
+      <li>Ficou pela metade · Em números · Próximo ano</li></ul></div>
     <div class="bloco"><h3>Privado por padrão</h3><ul>
       <li>Sem senha, sem cadastro, sem envio a outros serviços</li>
       <li>O botão "Modo postar" troca nomes de empresas e pessoas por termos genéricos</li>
@@ -149,8 +149,8 @@ const html = `<!DOCTYPE html>
   <h2>Assim fica a sua retrospectiva</h2>
   <p class="lead" style="margin-bottom:7mm">Capturas do arquivo que a IA entrega, preenchido com o caso de uma pessoa fictícia: gerente comercial que montou equipe, criou processos e lançou um produto próprio.</p>
   <div class="telas">
-    ${tel('00', 'Carregamento animado')}${tel('01', 'Capa e arquétipo')}${tel('02', 'Onde seu ano aconteceu')}${tel('03', 'Só você')}
-    ${tel('06', 'A virada')}${tel('07', 'Kriptonita')}${tel('09', 'Em números')}${tel('10', 'Próximo ano')}
+    ${tel('00', 'Carregamento animado')}${tel('01', 'Capa e arquétipo')}${tel('02', 'Capítulos do ano')}${tel('04', 'Linha do tempo')}
+    ${tel('08', 'Temas do ano')}${tel('09', 'Forças e travas')}${tel('11', 'Em números')}${tel('12', 'Próximo ano')}
   </div>
   <p class="nota">Exemplo ilustrativo com dados fictícios. A sua retrospectiva sai só das suas conversas, com as suas empresas, os seus projetos, as suas datas e as suas palavras.</p>
   <div class="num-pag">03</div>
@@ -173,7 +173,7 @@ const html = `<!DOCTYPE html>
       <li><b>Versão LinkedIn</b>: texto do ano profissional</li></ul></div>
     <div class="bloco"><h3>Perguntas frequentes</h3>
       <p><b>Minha IA não vê o histórico.</b> Ela avisa e oferece colar conversas ou o Modo Entrevista, com perguntas de tocar.</p>
-      <p style="margin-top:2mm"><b>Minha IA não cria arquivos.</b> Você recebe os 10 stories como cards no próprio chat.</p>
+      <p style="margin-top:2mm"><b>Minha IA não cria arquivos.</b> Você recebe os 12 stories como cards no próprio chat, com tabela e gráfico em texto.</p>
       <p style="margin-top:2mm"><b>Algo saiu genérico ou errado.</b> Toque em "Aprofundar um story" ou peça para mostrar as provas.</p></div>
     <div class="bloco"><h3>Privacidade</h3>
       <p>As instruções proíbem a IA de pedir senha, de fingir que vê o que não vê, de enviar suas conversas a outros serviços e de publicar qualquer coisa.</p>
@@ -183,11 +183,11 @@ const html = `<!DOCTYPE html>
 </section>
 
 <section class="fluxo">
-  <div class="fluxo-topo"><b>Prompt completo · Meu Ano Fora do Óbvio 3.0</b><span>Texto selecionável · também em .txt</span></div>
+  <div class="fluxo-topo"><b>Prompt completo · Meu Ano Fora do Óbvio 3.1</b><span>Texto selecionável · também em .txt</span></div>
   <div class="texto">${esc(instrucoes.trimEnd())}</div>
   <div class="codigo">${esc(codigo.trim())}</div>
   <div class="texto">${esc(fim.trim())}</div>
-  <div class="licenca">Meu Ano Fora do Óbvio · versão 3.0 · Licença de uso pessoal: use à vontade para criar as suas retrospectivas. Não revenda nem redistribua este arquivo sem autorização.</div>
+  <div class="licenca">Meu Ano Fora do Óbvio · versão 3.1 · Licença de uso pessoal: use à vontade para criar as suas retrospectivas. Não revenda nem redistribua este arquivo sem autorização.</div>
 </section>
 </body></html>`;
 

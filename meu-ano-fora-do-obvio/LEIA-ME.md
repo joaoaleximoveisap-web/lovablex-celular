@@ -1,4 +1,4 @@
-# Meu Ano Fora do Óbvio · versão 3.0
+# Meu Ano Fora do Óbvio · versão 3.1
 
 Retrospectiva anual em stories, premium e escura, feita a partir do histórico real de cada pessoa. A pessoa só toca: anexa o PDF, envia e escolhe nas opções.
 
@@ -7,7 +7,7 @@ Retrospectiva anual em stories, premium e escura, feita a partir do histórico r
 |---|---|
 | `Meu Ano Fora do Óbvio.pdf` | O produto: 4 páginas de apresentação + o prompt completo + o modelo HTML, em texto selecionável |
 | `prompt-meu-ano-fora-do-obvio.txt` | O mesmo conteúdo para IAs que não leem PDF |
-| `exemplo/exemplo-retrospectiva.html` | Demonstração com dados fictícios: abra no celular e toque em Revelar |
+| `exemplo/1-profissional.html`, `2-pessoal.html`, `3-incompleto.html` | As 3 retrospectivas de teste montadas (dados fictícios): abra no celular e toque em Revelar |
 
 ## Bastidores
 | Arquivo | Para quê |
@@ -17,6 +17,7 @@ Retrospectiva anual em stories, premium e escura, feita a partir do histórico r
 | `fonte/gerar-pdf.mjs` | Gera o .txt e o PDF: `node fonte/gerar-pdf.mjs` |
 | `fonte/verificar-pdf.py` e `fonte/testar-modelo-do-pdf.mjs` | Testes automáticos |
 | `fonte/preencher.py` | Preenche o modelo com um JSON de dados |
+| `fonte/capturas-pdf.mjs` e `fonte/testar-exemplos.mjs` | Capturas para o PDF e teste dos 3 exemplos em iPhone 13 e SE |
 | `testes/RESULTADOS.md` | O que foi testado e o que falta testar |
 
 ## Como usar (3 linhas)

@@ -1,0 +1,111 @@
+{
+ "nome": "Caio",
+ "ano": 2026,
+ "caminho": "Profissional",
+ "periodo": "set e out (recorte curto)",
+ "arquetipo": "O Ceramista que Tirou a Ideia do Forno",
+ "carregando": [
+  "Lendo 3 trechos de setembro e outubro",
+  "Encontrando a primeira fornada",
+  "Conferindo o que tem prova",
+  "Separando fatos de suposições",
+  "Montando seus stories"
+ ],
+ "anonimizar": {},
+ "stories": [
+  {
+   "tipo": "capa",
+   "texto": "Um recorte curto, mas com um marco claro: a ideia da loja de cerâmica virou 20 canecas de verdade."
+  },
+  {
+   "rotulo": "Só você",
+   "titulo": "Da ideia ao forno",
+   "texto": "A loja online de cerâmica apareceu como ideia, sem data. Em 14 de setembro, ela virou coisa concreta: sua primeira fornada, com 20 canecas.",
+   "selo": "FEITO",
+   "provas": [
+    "sem data: a ideia",
+    "14/09 a primeira fornada"
+   ],
+   "destaque": "A ideia virou 20 canecas"
+  },
+  {
+   "tipo": "linha",
+   "rotulo": "Linha do tempo",
+   "titulo": "O que dá para afirmar",
+   "marcos": [
+    {
+     "quando": "sem data",
+     "titulo": "Ideia: abrir uma loja online de cerâmica",
+     "selo": "PLANEJADO"
+    },
+    {
+     "quando": "14/09",
+     "titulo": "Primeira fornada: 20 canecas, 4 racharam",
+     "selo": "FEITO"
+    }
+   ],
+   "destaque": "2 marcos com prova"
+  },
+  {
+   "tipo": "grafico",
+   "rotulo": "Cobertura",
+   "titulo": "Seu material cobre só 2 meses do ano",
+   "meses": [
+    "jan",
+    "fev",
+    "mar",
+    "abr",
+    "mai",
+    "jun",
+    "jul",
+    "ago",
+    "set",
+    "out",
+    "nov",
+    "dez"
+   ],
+   "temas": [
+    {
+     "nome": "Cerâmica",
+     "valores": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      3,
+      0,
+      null,
+      null
+     ]
+    }
+   ],
+   "fonte": "3 trechos · set e out · os outros meses ficam sem dados, e isso não quer dizer parados",
+   "destaque": "Só setembro e outubro têm dados"
+  },
+  {
+   "rotulo": "Ficou pela metade",
+   "titulo": "A loja ainda é ideia",
+   "itens": [
+    "Abrir a loja online: não há sinal nas conversas de que já abriu"
+   ],
+   "selo": "PLANEJADO",
+   "provas": [
+    "sem data"
+   ],
+   "destaque": "A loja ainda não abriu"
+  },
+  {
+   "tipo": "final",
+   "rotulo": "Próximo ano",
+   "titulo": "Cada fornada ensina.",
+   "manter": "Produzir em lotes pequenos, como a fornada de 20.",
+   "mudar": "Registrar o que causou as 4 canecas rachadas.",
+   "passo": "Na próxima fornada, anote a temperatura e o tempo de cada peça.",
+   "destaque": "Anote cada fornada"
+  }
+ ]
+}

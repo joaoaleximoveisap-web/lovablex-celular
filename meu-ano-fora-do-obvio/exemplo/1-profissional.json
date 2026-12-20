@@ -1,0 +1,319 @@
+{
+ "nome": "Rafa",
+ "ano": 2026,
+ "caminho": "Profissional",
+ "periodo": "fev a dez",
+ "arquetipo": "O Gerente que Virou Construtor de Ferramentas",
+ "carregando": [
+  "Lendo 41 conversas de fevereiro a dezembro",
+  "Reconstruindo sua passagem pela Horizonte Verde",
+  "Encontrando os 6 corretores do Reserva das Palmeiras",
+  "Separando o que você fez do que ficou no plano",
+  "Achando a virada de outubro",
+  "Montando seus stories"
+ ],
+ "anonimizar": {
+  "Horizonte Verde": "uma construtora",
+  "Reserva das Palmeiras": "um condomínio horizontal",
+  "Imobi Radar": "meu app"
+ },
+ "stories": [
+  {
+   "tipo": "capa",
+   "texto": "Você começou o ano montando time de vendas e terminou criando um produto seu. No meio disso, transformou bagunça em método."
+  },
+  {
+   "tipo": "capitulos",
+   "rotulo": "Onde seu ano aconteceu",
+   "titulo": "Três capítulos, uma obsessão: vender melhor",
+   "capitulos": [
+    {
+     "periodo": "Fev–Jun",
+     "titulo": "Gerente comercial na Horizonte Verde",
+     "texto": "Liderou 6 corretores no lançamento do Reserva das Palmeiras, um condomínio horizontal."
+    },
+    {
+     "periodo": "Jul–Set",
+     "titulo": "O arquiteto dos processos",
+     "texto": "Criou roteiro de visita, planilha-CRM por corretor e a reunião de segunda."
+    },
+    {
+     "periodo": "Out–Dez",
+     "titulo": "Fundador do Imobi Radar",
+     "texto": "Saiu da gestão para construir um app de diagnóstico de investimento imobiliário."
+    }
+   ],
+   "selo": "FEITO",
+   "provas": [
+    "08/02",
+    "14/07",
+    "17/10"
+   ],
+   "destaque": "Gestor, criador de processos e fundador"
+  },
+  {
+   "rotulo": "Só você",
+   "titulo": "Você treinava corretor como quem desenha um jogo",
+   "texto": "Em março, propôs um treinamento com ranking, fases e prêmio para quem agendasse mais visitas qualificadas. Ele não saiu inteiro, mas em maio voltou de outro jeito: as “missões da semana”.",
+   "selo": "LEITURA",
+   "provas": [
+    "29/03 proposta do treinamento",
+    "21/05 missões da semana"
+   ],
+   "destaque": "Você ensina vendendo como quem cria jogo"
+  },
+  {
+   "tipo": "linha",
+   "rotulo": "Linha do tempo",
+   "titulo": "Os momentos que marcaram o seu ano",
+   "marcos": [
+    {
+     "quando": "08/02",
+     "titulo": "Equipe de 6 corretores formada",
+     "texto": "8 candidatos entrevistados",
+     "selo": "FEITO"
+    },
+    {
+     "quando": "27/02",
+     "titulo": "Primeira venda relatada no Reserva",
+     "selo": "FEITO"
+    },
+    {
+     "quando": "29/03",
+     "titulo": "Proposta do treinamento gamificado",
+     "selo": "PLANEJADO"
+    },
+    {
+     "quando": "02/06",
+     "titulo": "Roteiro de visita em 5 etapas aplicado",
+     "selo": "FEITO"
+    },
+    {
+     "quando": "14/07",
+     "titulo": "Planilha-CRM no ar",
+     "selo": "FEITO"
+    },
+    {
+     "quando": "17/10",
+     "titulo": "Decisão de sair da gestão",
+     "selo": "FEITO"
+    },
+    {
+     "quando": "22/11",
+     "titulo": "1ª versão do Imobi Radar",
+     "selo": "FEITO"
+    }
+   ],
+   "destaque": "7 marcos, de fevereiro a novembro"
+  },
+  {
+   "rotulo": "Superpoder",
+   "titulo": "Transformar conversa de venda em processo",
+   "texto": "Você olhou o que os melhores corretores faziam na visita ao lote e virou roteiro: abertura, perguntas de perfil, caminhada pelo terreno e próximo passo combinado na hora. Em junho, a equipe inteira já usava.",
+   "selo": "FEITO",
+   "provas": [
+    "02/06 roteiro aplicado com a equipe"
+   ],
+   "destaque": "Seu forte: virar prática em método"
+  },
+  {
+   "rotulo": "O que você construiu",
+   "titulo": "Coisas que existem porque você fez",
+   "itens": [
+    "Uma equipe de 6 corretores, do zero (fev)",
+    "Roteiro de visita ao lote em 5 etapas (jun)",
+    "Planilha-CRM com funil por corretor (jul)",
+    "A primeira versão do diagnóstico do Imobi Radar (nov)"
+   ],
+   "selo": "FEITO",
+   "provas": [
+    "08/02 · 02/06 · 14/07 · 22/11"
+   ],
+   "destaque": "4 entregas que existem por sua causa"
+  },
+  {
+   "rotulo": "A virada",
+   "titulo": "De gerente de equipe a criador de produto",
+   "texto": "Em outubro, cansado de resolver o mesmo gargalo com planilha, você decidiu que o problema merecia um produto. Nas suas palavras: “quero girar o jogo e gerar venda com tecnologia”.",
+   "selo": "FEITO",
+   "provas": [
+    "17/10 conversa sobre sair da gestão"
+   ],
+   "destaque": "Outubro: da gestão para o próprio produto"
+  },
+  {
+   "tipo": "grafico",
+   "rotulo": "Temas do ano",
+   "titulo": "Do que o seu ano foi feito, mês a mês",
+   "meses": [
+    "jan",
+    "fev",
+    "mar",
+    "abr",
+    "mai",
+    "jun",
+    "jul",
+    "ago",
+    "set",
+    "out",
+    "nov",
+    "dez"
+   ],
+   "temas": [
+    {
+     "nome": "Equipe e vendas",
+     "valores": [
+      null,
+      3,
+      3,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "nome": "Treinamento",
+     "valores": [
+      null,
+      1,
+      3,
+      1,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "nome": "Processos",
+     "valores": [
+      null,
+      0,
+      1,
+      1,
+      1,
+      3,
+      3,
+      2,
+      2,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "nome": "Imobi Radar",
+     "valores": [
+      null,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      3,
+      3,
+      3
+     ]
+    }
+   ],
+   "fonte": "41 conversas · fev a dez · janeiro sem conversas",
+   "destaque": "Vendas no 1º semestre, Imobi Radar no fim"
+  },
+  {
+   "tipo": "balanco",
+   "rotulo": "Forças e travas",
+   "titulo": "O que te empurrou e o que te segurou",
+   "fortes": [
+    {
+     "t": "Enxerga processo onde os outros veem caos",
+     "p": "roteiro de visita (02/06), planilha-CRM (14/07)"
+    },
+    {
+     "t": "Aprende com quem está na ponta",
+     "p": "roteiro tirado das visitas dos melhores corretores (02/06)"
+    },
+    {
+     "t": "Coragem para mudar de rota",
+     "p": "saída da gestão (17/10)"
+    }
+   ],
+   "travas": [
+    {
+     "t": "Abrir uma frente nova antes de fechar a anterior",
+     "p": "11/08 · 19/09 · 28/11"
+    },
+    {
+     "t": "Dizer sim a pedidos sem olhar a agenda",
+     "p": "aconteceu ao menos uma vez (03/09)"
+    }
+   ],
+   "selo": "LEITURA",
+   "destaque": "Forte em método; trava em abrir frentes"
+  },
+  {
+   "rotulo": "Ficou pela metade",
+   "titulo": "Ideias boas que ainda pedem chegada",
+   "itens": [
+    "Treinamento gamificado completo para a equipe (proposto em 29/03)",
+    "Portfólio de lotes que o próprio corretor atualiza (12/06)",
+    "Integrar o diagnóstico do Imobi Radar ao CRM (18/09)"
+   ],
+   "selo": "PLANEJADO",
+   "provas": [
+    "Sem confirmação de conclusão nas conversas"
+   ],
+   "destaque": "3 ideias boas esperando conclusão"
+  },
+  {
+   "tipo": "numeros",
+   "rotulo": "Em números",
+   "titulo": "O seu ano em números (só os que você contou)",
+   "cards": [
+    {
+     "valor": "6",
+     "texto": "corretores liderados",
+     "prova": "08/02"
+    },
+    {
+     "valor": "8",
+     "texto": "candidatos entrevistados",
+     "prova": "08/02"
+    },
+    {
+     "valor": "5",
+     "texto": "etapas no roteiro de visita",
+     "prova": "02/06"
+    },
+    {
+     "valor": "1",
+     "texto": "produto próprio criado",
+     "prova": "22/11"
+    }
+   ],
+   "selo": "FEITO",
+   "destaque": "6 corretores, 8 entrevistas, 1 produto"
+  },
+  {
+   "tipo": "final",
+   "rotulo": "Próximo ano",
+   "titulo": "Menos frentes. Mais gente usando.",
+   "manter": "O olhar de quem vendeu na ponta: é ele que faz o Imobi Radar resolver dor de verdade.",
+   "mudar": "Uma frente ativa por vez, com data de fim antes de abrir a próxima.",
+   "passo": "Esta semana, mostre o diagnóstico para 3 corretores da sua antiga equipe e anote onde eles travarem.",
+   "destaque": "Uma frente por vez, com usuário real"
+  }
+ ]
+}

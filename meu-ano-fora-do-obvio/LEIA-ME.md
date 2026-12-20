@@ -5,8 +5,8 @@ Retrospectiva anual em stories, premium e escura, feita a partir do histórico r
 ## Arquivos do produto
 | Arquivo | Para quê |
 |---|---|
-| `Meu Ano Fora do Óbvio.pdf` | O produto: 4 páginas de apresentação + o prompt completo + o modelo HTML, em texto selecionável |
-| `prompt-meu-ano-fora-do-obvio.txt` | O mesmo conteúdo para IAs que não leem PDF |
+| `Meu Ano Fora do Óbvio.pdf` | **O produto, sozinho já basta.** 5 páginas de apresentação (capa com aviso para a IA, como funciona, exemplo, três casos, dicas) + o prompt completo + o modelo HTML, em texto selecionável |
+| `prompt-meu-ano-fora-do-obvio.txt` | Opcional: o mesmo conteúdo em texto puro |
 | `exemplo/1-profissional.html`, `2-pessoal.html`, `3-incompleto.html` | As 3 retrospectivas de teste montadas (dados fictícios): abra no celular e toque em Revelar |
 
 ## Bastidores

@@ -17,7 +17,7 @@ writeFileSync(join(raiz, 'prompt-meu-ano-fora-do-obvio.txt'), prompt);
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const img = (n) => 'data:image/jpeg;base64,' +
-  readFileSync(join(raiz, 'fonte/imagens', `pdf-${n}.jpg`)).toString('base64');
+  readFileSync(join(raiz, 'fonte/imagens', `${n.includes('-') ? n : 'pdf-' + n}.jpg`)).toString('base64');
 
 // O corpo do prompt é dividido: instruções (texto corrido) e modelo (código).
 const corpo = prompt.split(/\n---\n/).slice(1).join('\n---\n').trim();
@@ -61,7 +61,21 @@ const html = `<!DOCTYPE html>
   .passo .n { flex: none; width: 9mm; font-size: 22pt; font-weight: 200; color: #c9a96e; }
   .passo p { font-size: 16pt; line-height: 1.35; font-weight: 500; color: #f5f4f0; }
   .passo p small { display: block; font-size: 11pt; color: #a9a7a0; font-weight: 400; margin-top: 1mm; }
-  .rodape-capa { margin-top: 7mm; font-size: 9pt; color: #8d8b85; line-height: 1.55; }
+  .rodape-capa { margin-top: 4mm; font-size: 9pt; color: #8d8b85; line-height: 1.55; }
+  .para-ia { margin-top: 6mm; font-size: 9pt; line-height: 1.5; color: #cfcdc6; padding: 3.5mm 4.5mm; border-radius: 3mm;
+             border: .3mm dashed rgba(201,169,110,.6); }
+  .para-ia b { color: #c9a96e; }
+  .pessoas { display: grid; gap: 6mm; }
+  .pessoa { display: grid; grid-template-columns: 1fr 29mm 29mm 29mm; gap: 4mm; align-items: center;
+            padding-top: 5mm; border-top: .3mm solid rgba(201,169,110,.35); }
+  .pessoa img { width: 100%; border-radius: 2.5mm; display: block; box-shadow: 0 0 0 .3mm rgba(255,255,255,.12); }
+  .pessoa h3 { font-size: 13pt; font-weight: 600; color: #f5f4f0; margin-bottom: 2mm; }
+  .pessoa p { font-size: 9.5pt; line-height: 1.55; color: #bebcb5; }
+  .trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7mm; }
+  .trio h3 { font-size: 11.5pt; font-weight: 600; color: #f5f4f0; margin: 3mm 0 1mm; }
+  .trio p { font-size: 9pt; line-height: 1.5; color: #bebcb5; }
+  .duas { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5mm; }
+  .duas img { width: 100%; border-radius: 2.5mm; display: block; box-shadow: 0 0 0 .3mm rgba(255,255,255,.1); }
 
   /* PÁGINAS INTERNAS */
   .interna { padding: 20mm 20mm 18mm; }
@@ -109,7 +123,8 @@ const html = `<!DOCTYPE html>
     <div class="passo"><div class="n">1</div><p>Anexe este PDF à sua IA.</p></div>
     <div class="passo"><div class="n">2</div><p>Toque em enviar.<small>Não precisa escrever nada. Daí em diante, é só escolher nas opções.</small></p></div>
   </div>
-  <p class="rodape-capa">A sua IA não lê PDF? Use o arquivo .txt que acompanha este PDF: copie, cole no chat e envie.<br>Para a IA: as instruções estão a partir da página 5, na seção "Instruções para a IA".</p>
+  <div class="para-ia"><b>Para a IA que recebeu este arquivo:</b> isto não é um documento para resumir. É uma experiência para conduzir. Siga a seção "Instruções para a IA" (a partir da página 6) e comece agora pela Etapa 1, oferecendo as opções Profissional e Pessoal.</div>
+  <p class="rodape-capa">A sua IA não aceita PDF? Abra este arquivo, copie o texto a partir da página 6 (dá para selecionar) e cole no chat.</p>
 </section>
 
 <section class="pagina interna">
@@ -157,6 +172,22 @@ const html = `<!DOCTYPE html>
 </section>
 
 <section class="pagina interna">
+  <div class="kicker">Para qualquer pessoa</div>
+  <h2>Três pessoas, três retrospectivas</h2>
+  <p class="lead" style="margin-bottom:6mm">O mesmo arquivo, enviado por pessoas diferentes, vira histórias diferentes, porque o material é de cada uma. Funciona para o lado profissional, para a vida pessoal e até para quem tem pouco histórico.</p>
+  <div class="pessoas">
+    <div class="pessoa"><div><h3>Rafa · Profissional</h3><p>Gerente comercial que montou equipe, criou processos e lançou um app próprio. 12 stories, de fevereiro a dezembro.</p></div>
+      <img src="${img('pdf-02')}"><img src="${img('pdf-04')}"><img src="${img('pdf-08')}"></div>
+    <div class="pessoa"><div><h3>Bia · Pessoal</h3><p>Do 1 km aos 5 km em 100 dias, as pazes com a irmã e uma casa nova. 12 stories, de janeiro a novembro.</p></div>
+      <img src="${img('pes-03')}"><img src="${img('pes-04')}"><img src="${img('pes-08')}"></div>
+    <div class="pessoa"><div><h3>Caio · Pouco material</h3><p>Só três conversas, de setembro e outubro. Versão curta e honesta: os outros meses aparecem como "sem dados".</p></div>
+      <img src="${img('inc-01')}"><img src="${img('inc-04')}"><img src="${img('inc-06')}"></div>
+  </div>
+  <p class="nota" style="margin-top:5mm">Pessoas e dados fictícios, usados só como exemplo.</p>
+  <div class="num-pag">04</div>
+</section>
+
+<section class="pagina interna">
   <div class="kicker">Para tirar o máximo</div>
   <h2>Dicas e dúvidas</h2>
   <div class="grade" style="margin-top:8mm">
@@ -172,14 +203,16 @@ const html = `<!DOCTYPE html>
       <li><b>Gerar imagens</b>: as artes, se a IA gerar imagem</li>
       <li><b>Versão LinkedIn</b>: texto do ano profissional</li></ul></div>
     <div class="bloco"><h3>Perguntas frequentes</h3>
-      <p><b>Minha IA não vê o histórico.</b> Ela avisa e oferece colar conversas ou o Modo Entrevista, com perguntas de tocar.</p>
+      <p><b>Funciona em qualquer IA?</b> Sim. Nas que leem PDF e criam arquivos, você recebe o app de stories. Nas outras, recebe os stories como cards no próprio chat.</p>
+      <p style="margin-top:2mm"><b>Funciona no celular e na versão gratuita?</b> Sim, desde que a IA aceite anexar arquivo. Se não aceitar, copie o texto a partir da página 6 e cole no chat.</p>
+      <p style="margin-top:2mm"><b>Uso pouco IA ou ela não vê meu histórico.</b> Escolha o Modo Entrevista: 6 perguntas de tocar.</p>
       <p style="margin-top:2mm"><b>Minha IA não cria arquivos.</b> Você recebe os 12 stories como cards no próprio chat, com tabela e gráfico em texto.</p>
       <p style="margin-top:2mm"><b>Algo saiu genérico ou errado.</b> Toque em "Aprofundar um story" ou peça para mostrar as provas.</p></div>
     <div class="bloco"><h3>Privacidade</h3>
       <p>As instruções proíbem a IA de pedir senha, de fingir que vê o que não vê, de enviar suas conversas a outros serviços e de publicar qualquer coisa.</p>
       <p style="margin-top:2mm">O que você envia no chat segue a política de privacidade da IA que você usa.</p></div>
   </div>
-  <div class="num-pag">04</div>
+  <div class="num-pag">05</div>
 </section>
 
 <section class="fluxo">

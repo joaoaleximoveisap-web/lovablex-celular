@@ -20,6 +20,18 @@ for (let i = 1; i <= n; i++) {
   await p.screenshot({ path: `fonte/imagens/pdf-${String(i).padStart(2, '0')}.png` });
   if (i < n) await p.evaluate(() => document.querySelector('.story.ativo .nav .btn:last-child').click());
 }
+// Capturas extras dos outros dois casos (página "Três pessoas, três retrospectivas").
+for (const [arq, pref, quais] of [['2-pessoal', 'pes', [1, 3, 4, 8]], ['3-incompleto', 'inc', [1, 4, 6]]]) {
+  const q = await (await b.newContext({ ...devices['iPhone 13'], reducedMotion: 'reduce' })).newPage();
+  await q.goto('file://' + resolve(`exemplo/${arq}.html`));
+  await q.waitForSelector('#revelar', { state: 'visible' });
+  await q.evaluate(() => document.getElementById('revelar').click()); await q.waitForTimeout(300);
+  const total = await q.$$eval('.story', (e) => e.length);
+  for (let i = 1; i <= total; i++) {
+    if (quais.includes(i)) await q.screenshot({ path: `fonte/imagens/${pref}-${String(i).padStart(2, '0')}.png` });
+    if (i < total) await q.evaluate(() => document.querySelector('.story.ativo .nav .btn:last-child').click());
+  }
+}
 await b.close();
 execFileSync('python3', ['-c', `
 import glob, os

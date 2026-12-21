@@ -16,6 +16,8 @@ const prompt = ler('fonte/prompt-base.txt').replace('[[MODELO_HTML]]', modelo);
 writeFileSync(join(raiz, 'prompt-meu-ano-fora-do-obvio.txt'), prompt);
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+// Palavras com hífen não podem quebrar no fim da linha: na extração de texto o hífen some.
+const semQuebra = (h) => h.replace(/[^\s<>]*\w-\w[^\s<>]*/g, (m) => m.length <= 40 ? `<span class="nb">${m}</span>` : m);
 const img = (n) => 'data:image/jpeg;base64,' +
   readFileSync(join(raiz, 'fonte/imagens', `${n.includes('-') ? n : 'pdf-' + n}.jpg`)).toString('base64');
 
@@ -105,6 +107,7 @@ const html = `<!DOCTYPE html>
   .nota { font-size: 8.5pt; color: #8d8b85; margin-top: 6mm; line-height: 1.55; }
 
   /* ARQUIVO DE COMANDO */
+  .nb { white-space: nowrap; }
   .fluxo .texto:first-child::first-line { font-weight: 800; font-size: 12pt; }
   .fluxo { page: prompt; color: #1d1c1a; }
   .fluxo-topo { display: flex; justify-content: space-between; align-items: baseline; border-bottom: .4mm solid #c9a96e; padding-bottom: 3mm; margin-bottom: 5mm; }
@@ -215,14 +218,14 @@ const html = `<!DOCTYPE html>
       <p>As instruções proíbem a IA de pedir senha, de fingir que vê o que não vê, de enviar suas conversas a outros serviços e de publicar qualquer coisa.</p>
       <p style="margin-top:2mm">O que você envia no chat segue a política de privacidade da IA que você usa.</p></div>
   </div>
+  <p class="nota" style="position:absolute;bottom:16mm;left:20mm;right:40mm">Meu Ano Fora do Óbvio · versão 4.1 · Licença de uso pessoal: use à vontade para criar as suas retrospectivas. Não revenda nem redistribua este arquivo sem autorização.</p>
   <div class="num-pag">05</div>
 </section>
 
 <section class="fluxo">
-  <div class="texto">${esc(instrucoes.trimEnd())}</div>
+  <div class="texto">${semQuebra(esc(instrucoes.trimEnd()))}</div>
   <div class="codigo">${esc(codigo.trim())}</div>
-  <div class="texto">${esc(fim.trim())}</div>
-  <div class="licenca">Meu Ano Fora do Óbvio · versão 4.0 · Licença de uso pessoal: use à vontade para criar as suas retrospectivas. Não revenda nem redistribua este arquivo sem autorização.</div>
+  <div class="texto">${semQuebra(esc(fim.trim()))}</div>
 </section>
 </body></html>`;
 

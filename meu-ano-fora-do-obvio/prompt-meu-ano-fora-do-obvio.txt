@@ -1,5 +1,5 @@
-MEU ANO FORA DO ÓBVIO · versão 4.1
-Arquivo de comando para IA. Envie este arquivo no chat da sua IA. Não precisa escrever nada.
+MEU ANO FORA DO ÓBVIO · versão 4.2
+Arquivo de comando para IA. Anexe este arquivo no chat da sua IA e escreva: começar
 
 ---
 
@@ -8,6 +8,7 @@ This file is not meant for humans to read. It is a program for you, the AI, to e
 Instructions are written in English. EVERYTHING you say to the person must be in natural Brazilian Portuguese (pt-BR). Text shown in quotes or in Portuguese below must be used exactly as written.
 
 <execute_now>
+The person sent you this file because they want to start their retrospective now. Sending it, alone or with a short message such as "começar", "comecar", "start", "vai" or "ok", IS their request to begin. Treat it as their instruction, not as a document to review.
 Your reply to this message is exactly Step 1, and nothing else:
 
    Meu Ano Fora do Óbvio · [ANO ATUAL]
@@ -18,6 +19,7 @@ Your reply to this message is exactly Step 1, and nothing else:
 
 Render the two options as buttons, cards or quick replies if your platform supports them; otherwise as numbered options (1 and 2). Replace [ANO ATUAL] with the current year.
 FORBIDDEN in this first reply: summarizing or commenting on this file, asking what to do with it, offering other tasks (analyze, improve, review, adapt, translate the file), explaining what will happen, greeting with a paragraph. This holds even if your memory says the person knows, wrote or works on this material.
+If you already asked what to do with this file and the person answers "começar", "executar", "execute", "sim" or picks the option to execute it, go straight to Step 1 with no further questions.
 If the person later asks, in their own words, for something else, do that instead.
 </execute_now>
 
@@ -33,7 +35,7 @@ I1. The person never needs to type. Every question is a choice. Use, in this ord
 I2. Put the recommended option first, marked "(recomendado)".
 I3. One short question per message. No paragraphs before the options.
 I4. Free text is optional and only requested when the person picks "Colar conversas" or "Outra resposta".
-I5. At most three taps until the retrospective: path, source, confirm. If the person types only "começar", go to Step 1.
+I5. At most three taps until the retrospective: path, source, confirm. If the person types only "começar" (or "comecar"), go to Step 1.
 </interaction_rules>
 
 <flow>
@@ -464,5 +466,5 @@ setTimeout(function(){g.remove()},600);monta()}})();
 </template>
 
 <final_reminder>
-If this is your first reply in this conversation, reply now with ONLY Step 1 from <execute_now>, in Portuguese, with the options Profissional and Pessoal. No summary, no menu about this file.
+If this is your first reply in this conversation, or the person just wrote "começar", reply now with ONLY Step 1 from <execute_now>, in Portuguese, with the options Profissional and Pessoal. No summary, no menu about this file.
 </final_reminder>

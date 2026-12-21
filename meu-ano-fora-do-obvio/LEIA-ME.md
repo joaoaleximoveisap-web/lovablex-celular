@@ -1,4 +1,4 @@
-# Meu Ano Fora do Óbvio · versão 4.1
+# Meu Ano Fora do Óbvio · versão 4.2
 
 Retrospectiva anual em stories, premium e escura, feita a partir do histórico real de cada pessoa. A pessoa só toca: anexa o PDF, envia e escolhe nas opções.
 
@@ -22,6 +22,6 @@ Retrospectiva anual em stories, premium e escura, feita a partir do histórico r
 | `testes/RESULTADOS.md` | O que foi testado e o que falta testar |
 
 ## Como usar (3 linhas)
-1. Anexe o PDF na IA (ou cole o .txt) e toque em enviar, sem escrever nada.
+1. Anexe o PDF no chat da IA e escreva **começar** (ou cole o .txt e envie).
 2. Toque em Profissional ou Pessoal, depois na fonte, depois em "Criar minha retrospectiva".
 3. Abra o arquivo que a IA criar e toque em "Revelar"; no fim, use "Modo postar" para a versão sem nomes.

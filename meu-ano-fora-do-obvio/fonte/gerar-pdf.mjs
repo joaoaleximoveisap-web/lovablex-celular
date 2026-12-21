@@ -127,10 +127,10 @@ const html = `<!DOCTYPE html>
   <div class="selos"><span>Qualquer IA</span><span>Só tocar</span><span>Nada inventado</span><span>Privado</span></div>
   <div class="acao">
     <div class="kicker">Como começar</div>
-    <div class="passo"><div class="n">1</div><p>Anexe este PDF à sua IA.</p></div>
-    <div class="passo"><div class="n">2</div><p>Toque em enviar.<small>Não precisa escrever nada. A IA começa sozinha e, daí em diante, é só escolher nas opções.</small></p></div>
+    <div class="passo"><div class="n">1</div><p>Anexe este PDF no chat da sua IA.</p></div>
+    <div class="passo"><div class="n">2</div><p>Escreva <b style="color:#c9a96e">começar</b> e envie.<small>É a única palavra que você digita. Daí em diante, é só tocar nas opções.</small></p></div>
   </div>
-  <p class="rodape-capa">Se a IA perguntar o que fazer com o arquivo, responda só: <b style="color:#c9a96e">começar</b>.<br>A sua IA não aceita PDF? Use o arquivo .txt: copie, cole no chat e envie.</p>
+  <p class="rodape-capa">Se a IA ainda perguntar o que fazer com o arquivo, responda: <b style="color:#c9a96e">começar</b>.<br>A sua IA não aceita PDF? Use o arquivo .txt: copie, cole no chat e envie.</p>
 </section>
 
 <section class="pagina interna">
@@ -218,7 +218,7 @@ const html = `<!DOCTYPE html>
       <p>As instruções proíbem a IA de pedir senha, de fingir que vê o que não vê, de enviar suas conversas a outros serviços e de publicar qualquer coisa.</p>
       <p style="margin-top:2mm">O que você envia no chat segue a política de privacidade da IA que você usa.</p></div>
   </div>
-  <p class="nota" style="position:absolute;bottom:16mm;left:20mm;right:40mm">Meu Ano Fora do Óbvio · versão 4.1 · Licença de uso pessoal: use à vontade para criar as suas retrospectivas. Não revenda nem redistribua este arquivo sem autorização.</p>
+  <p class="nota" style="position:absolute;bottom:16mm;left:20mm;right:40mm">Meu Ano Fora do Óbvio · versão 4.2 · Licença de uso pessoal: use à vontade para criar as suas retrospectivas. Não revenda nem redistribua este arquivo sem autorização.</p>
   <div class="num-pag">05</div>
 </section>
 

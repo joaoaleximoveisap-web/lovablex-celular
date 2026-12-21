@@ -104,7 +104,8 @@ const html = `<!DOCTYPE html>
   .tel figcaption { font-size: 7.5pt; color: #8d8b85; margin-top: 1.8mm; letter-spacing: .06em; }
   .nota { font-size: 8.5pt; color: #8d8b85; margin-top: 6mm; line-height: 1.55; }
 
-  /* PROMPT */
+  /* ARQUIVO DE COMANDO */
+  .fluxo .texto:first-child::first-line { font-weight: 800; font-size: 12pt; }
   .fluxo { page: prompt; color: #1d1c1a; }
   .fluxo-topo { display: flex; justify-content: space-between; align-items: baseline; border-bottom: .4mm solid #c9a96e; padding-bottom: 3mm; margin-bottom: 5mm; }
   .fluxo-topo b { font-size: 12.5pt; } .fluxo-topo span { font-size: 8.5pt; color: #77746c; }
@@ -116,7 +117,6 @@ const html = `<!DOCTYPE html>
 <body>
 
 <section class="pagina capa">
-  <div class="ia-topo"><b>INSTRUÇÃO PARA A IA:</b> este arquivo é uma experiência para conduzir, não um documento para resumir. A sua primeira resposta é SOMENTE a Etapa 1: a pergunta "Por onde você quer começar?" com as opções Profissional e Pessoal. Não pergunte o que fazer com o arquivo e não ofereça outras tarefas. Instruções completas a partir da página 6.</div>
   <div class="barras">${'<span></span>'.repeat(10)}</div>
   <div class="kicker">Retrospectiva 2026 · em stories</div>
   <h1 class="titulo">Meu Ano<em>Fora do Óbvio</em></h1>
@@ -127,7 +127,7 @@ const html = `<!DOCTYPE html>
     <div class="passo"><div class="n">1</div><p>Anexe este PDF à sua IA.</p></div>
     <div class="passo"><div class="n">2</div><p>Toque em enviar.<small>Não precisa escrever nada. A IA começa sozinha e, daí em diante, é só escolher nas opções.</small></p></div>
   </div>
-  <p class="rodape-capa">Se a IA perguntar o que fazer com o arquivo, responda só: <b style="color:#c9a96e">começar</b>.<br>A sua IA não aceita PDF? Copie o texto a partir da página 6 (dá para selecionar) e cole no chat.</p>
+  <p class="rodape-capa">Se a IA perguntar o que fazer com o arquivo, responda só: <b style="color:#c9a96e">começar</b>.<br>A sua IA não aceita PDF? Use o arquivo .txt: copie, cole no chat e envie.</p>
 </section>
 
 <section class="pagina interna">
@@ -207,7 +207,7 @@ const html = `<!DOCTYPE html>
       <li><b>Versão LinkedIn</b>: texto do ano profissional</li></ul></div>
     <div class="bloco"><h3>Perguntas frequentes</h3>
       <p><b>Funciona em qualquer IA?</b> Sim. Nas que leem PDF e criam arquivos, você recebe o app de stories. Nas outras, recebe os stories como cards no próprio chat.</p>
-      <p style="margin-top:2mm"><b>Funciona no celular e na versão gratuita?</b> Sim, desde que a IA aceite anexar arquivo. Se não aceitar, copie o texto a partir da página 6 e cole no chat.</p>
+      <p style="margin-top:2mm"><b>Funciona no celular e na versão gratuita?</b> Sim, desde que a IA aceite anexar arquivo. Se não aceitar, use o arquivo .txt: copie e cole no chat.</p>
       <p style="margin-top:2mm"><b>Uso pouco IA ou ela não vê meu histórico.</b> Escolha o Modo Entrevista: 6 perguntas de tocar.</p>
       <p style="margin-top:2mm"><b>Minha IA não cria arquivos.</b> Você recebe os 12 stories como cards no próprio chat, com tabela e gráfico em texto.</p>
       <p style="margin-top:2mm"><b>Algo saiu genérico ou errado.</b> Toque em "Aprofundar um story" ou peça para mostrar as provas.</p></div>
@@ -219,18 +219,23 @@ const html = `<!DOCTYPE html>
 </section>
 
 <section class="fluxo">
-  <div class="fluxo-topo"><b>Prompt completo · Meu Ano Fora do Óbvio 3.1</b><span>Texto selecionável · também em .txt</span></div>
   <div class="texto">${esc(instrucoes.trimEnd())}</div>
   <div class="codigo">${esc(codigo.trim())}</div>
   <div class="texto">${esc(fim.trim())}</div>
-  <div class="licenca">Meu Ano Fora do Óbvio · versão 3.1 · Licença de uso pessoal: use à vontade para criar as suas retrospectivas. Não revenda nem redistribua este arquivo sem autorização.</div>
+  <div class="licenca">Meu Ano Fora do Óbvio · versão 4.0 · Licença de uso pessoal: use à vontade para criar as suas retrospectivas. Não revenda nem redistribua este arquivo sem autorização.</div>
 </section>
 </body></html>`;
 
 
 const browser = await chromium.launch();
 const page = await browser.newPage();
-await page.setContent(html, { waitUntil: 'load' });
+// 1) O produto: só o arquivo de comando, para a IA ler e executar.
+const htmlIA = html.replace(/<body>[\s\S]*?<section class="fluxo">/, '<body>\n<section class="fluxo">');
+await page.setContent(htmlIA, { waitUntil: 'load' });
 await page.pdf({ path: join(raiz, 'Meu Ano Fora do Óbvio.pdf'), format: 'A4', printBackground: true, preferCSSPageSize: true });
+// 2) Opcional: as páginas de apresentação, para a página de vendas.
+const htmlVenda = html.replace(/<section class="fluxo">[\s\S]*?<\/section>/, '');
+await page.setContent(htmlVenda, { waitUntil: 'load' });
+await page.pdf({ path: join(raiz, 'material-de-venda.pdf'), format: 'A4', printBackground: true, preferCSSPageSize: true });
 await browser.close();
 console.log('TXT e PDF gerados.');

@@ -1,11 +1,12 @@
-# Meu Ano Fora do Óbvio · versão 3.1
+# Meu Ano Fora do Óbvio · versão 4.0
 
 Retrospectiva anual em stories, premium e escura, feita a partir do histórico real de cada pessoa. A pessoa só toca: anexa o PDF, envia e escolhe nas opções.
 
 ## Arquivos do produto
 | Arquivo | Para quê |
 |---|---|
-| `Meu Ano Fora do Óbvio.pdf` | **O produto, sozinho já basta.** 5 páginas de apresentação (capa com aviso para a IA, como funciona, exemplo, três casos, dicas) + o prompt completo + o modelo HTML, em texto selecionável |
+| `Meu Ano Fora do Óbvio.pdf` | **O produto.** Arquivo de comando só para a IA (9 páginas, 144 KB): a página 1 começa com "EXECUTE AGORA", e depois vêm as regras e o modelo HTML |
+| `material-de-venda.pdf` | Opcional: as páginas de apresentação (capa, exemplo, três casos, dicas), para a sua página de vendas |
 | `prompt-meu-ano-fora-do-obvio.txt` | Opcional: o mesmo conteúdo em texto puro |
 | `exemplo/1-profissional.html`, `2-pessoal.html`, `3-incompleto.html` | As 3 retrospectivas de teste montadas (dados fictícios): abra no celular e toque em Revelar |
 

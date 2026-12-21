@@ -9,10 +9,8 @@ txt = open("prompt-meu-ano-fora-do-obvio.txt", encoding="utf-8").read().split("\
 txt = txt.split("<!DOCTYPE html>")[0]  # o código do modelo é testado à parte (testar-modelo-do-pdf)
 bruto = open(pdf, "rb").read()
 falhas = []
-if "Anexe este PDF" not in capa or "Toque em enviar." not in capa:
-    falhas.append("capa sem a ação principal")
-if not norm(capa).startswith("INSTRUÇÃO PARA A IA"):
-    falhas.append("a primeira coisa lida na capa não é a instrução para a IA")
+if not norm(capa).startswith("MEU ANO FORA DO ÓBVIO · ARQUIVO DE COMANDO PARA A IA") or "EXECUTE AGORA" not in capa:
+    falhas.append("a página 1 não começa pelo comando para a IA")
 junto = re.sub(r"\s", "", tudo)  # linhas longas sem espaço quebram no PDF; compara sem espaços
 faltando = [l for l in (norm(x) for x in txt.splitlines()) if l and re.sub(r"\s", "", l) not in junto]
 if faltando:
@@ -20,5 +18,5 @@ if faltando:
 for marca in (b"/JavaScript", b"/JS ", b"/OpenAction", b"/AA "):
     if marca in bruto:
         falhas.append(f"PDF contém {marca.decode()}")
-print("OK: capa com a ação, prompt completo em texto selecionável, sem JavaScript." if not falhas else "\n".join(falhas))
+print("OK: página 1 começa pelo comando, instruções completas em texto selecionável, sem JavaScript." if not falhas else "\n".join(falhas))
 sys.exit(1 if falhas else 0)

@@ -11,6 +11,8 @@ bruto = open(pdf, "rb").read()
 falhas = []
 if "Anexe este PDF" not in capa or "Toque em enviar." not in capa:
     falhas.append("capa sem a ação principal")
+if not norm(capa).startswith("INSTRUÇÃO PARA A IA"):
+    falhas.append("a primeira coisa lida na capa não é a instrução para a IA")
 junto = re.sub(r"\s", "", tudo)  # linhas longas sem espaço quebram no PDF; compara sem espaços
 faltando = [l for l in (norm(x) for x in txt.splitlines()) if l and re.sub(r"\s", "", l) not in junto]
 if faltando:
